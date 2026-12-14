@@ -1,6 +1,6 @@
 ### Hi there!👋
 
-🚀 I'm a Robotics Software Engineer working on autonomous vehicles in industry. Check out my full finished project [portfolio](https://maximeliofinchportfolio.vercel.app/)!
+🚀 I'm a Robotics Software Engineer working on autonomous vehicles in industry. Check out my full finished project [portfolio](https://mfrobportfolio.vercel.app/)!
 
 🔭 **Areas of Interest**: Embedded Systems, Robotics, Control Systems.
 
@@ -13,4 +13,4 @@
 
 ---
 
-_Last Updated: 12/03/2026_
+_Last Updated: 12/13/2026_
